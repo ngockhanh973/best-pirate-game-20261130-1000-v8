@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERWAKE — a pirate game of cargo, heel and guns</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #071a1a; height: 100%; overflow: hidden; }
+  #sea { position: fixed; left: 0; top: 0; display: block; width: 1280px; height: 800px; background: #0a2626; }
+  #fallback { position: absolute; left: 12px; top: 12px; color: #f6ebcf;
+    font: 16px Verdana, sans-serif; display: none; }
+</style>
+</head>
+<body>
+<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">EMBERWAKE — a pirate game of cargo, heel and guns</h1>
+<canvas id="sea" width="1280" height="800" role="img"
+  aria-label="EMBERWAKE pirate game: a brig under sail on a charted sea"></canvas>
+<p id="fallback">EMBERWAKE needs JavaScript and canvas to play.</p>
+<script type="module" src="./src/boot.js"></script>
+</body>
+</html>
