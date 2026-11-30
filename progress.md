@@ -113,4 +113,8 @@ pre-submit-check.sh --session <builder.jsonl> --kit <kit>: TẤT CẢ PASS.
 - KHÔNG nộp (theo brief — coordinator làm).
 
 ## Commit
-(TODO)
+- db4d160 "EMBERWAKE v8: fresh build, 3 v7 legibility fixes, canon run,
+  4 real renders" — 23 files, pushed to origin main, verified by
+  `git ls-remote origin main` = db4d1609be5cde52070610790c2598cb10f19116.
+- Repo: https://github.com/ngockhanh973/best-pirate-game-20261130-1000-v8
+- KHÔNG nộp, KHÔNG chấm GLM (theo brief — coordinator làm).
